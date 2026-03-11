@@ -1,0 +1,1 @@
+@extends("layouts.app") @section("content") <div class="page-header"><h1>Reports</h1></div><div class="card"><div class="card-body"><ul><li><a href="{{ route("dashboard.sales-report") }}">Sales Report</a></li><li><a href="{{ route("inventory.reorder-report") }}">Reorder Report</a></li></ul></div></div> @endsection

@@ -1,0 +1,1 @@
+@extends("layouts.app") @section("content") <div class="card"><div class="card-header">Reorder Report</div><div class="card-body">@if($items->count() > 0) <table class="table">@foreach($items as $item) <tr><td>{{ $item->name }}</td><td>Stock: {{ $item->quantity }}</td><td>Reorder: {{ $item->reorder_point }}</td></tr> @endforeach</table> @endif</div></div> @endsection
